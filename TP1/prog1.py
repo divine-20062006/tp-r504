@@ -1,11 +1,10 @@
+import fonction as f
 
 print("hello, world!")
 
 while True:
-    a = input("Entrez un nombre (ou CTRL-C pour quitter) : ")
-    b = input("Entrez un autre nombre (ou CTRL-C pour quitter) : ")
-    nombreA = float(a)
-    nombreB = float(b)
+    a = int(input("Entrez un nombre (ou CTRL-C pour quitter) : "))
+    b = int(input("Entrez un autre nombre (ou CTRL-C pour quitter) : "))
 
-    resultat = nombreA ** nombreB
-    print (f"Le résultat de {nombreA} élevé à la puissance {nombreB} est : {resultat}")
+    res = f.puissance(a, b)
+    print(f"Le résultat de {a} élevé à la puissance {b} est : {res}")
